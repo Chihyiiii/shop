@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的購物車 | Aura Autumn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aura<span>Autumn</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">返回購物</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">購物清單</h2>
+        <div class="cart-container">
+            <div id="cartItemsList" class="cart-items"></div>
+            <div class="cart-summary">
+                <h3>結帳摘要</h3>
+                <div class="summary-row"><span>商品小計</span><span id="subtotal">$0</span></div>
+                <div class="summary-row"><span>預估運費</span><span>$60</span></div>
+                <hr>
+                <div class="summary-row total"><span>總金額</span><span id="finalTotal">$0</span></div>
+                <button class="checkout-btn" onclick="alert('訂單已送出，感謝購買！')">確認結帳</button>
+            </div>
+        </div>
+    </main>
+    <script src="cart.js"></script>
+</body>
+</html>

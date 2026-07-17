@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Autumn | 質感秋冬</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aura<span>Autumn</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="cart.html">購物車</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Winter Collection 2026</h1>
+            <p>低飽和色系，重塑冬日優雅</p>
+            <a href="#products" class="btn">立即選購</a>
+        </div>
+    </section>
+
+    <main id="products" class="container">
+        <h2 class="section-title">秋冬精選單品</h2>
+        <div class="product-grid">
+            <div class="product-card" data-category="top">
+                <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600" alt="Sweater">
+                <div class="product-info"><h3>奶油白羊毛衫</h3><p class="price">$1,280</p><button class="add-to-cart">加入購物車</button></div>
+            </div>
+            <div class="product-card" data-category="top">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600" alt="Jacket">
+                <div class="product-info"><h3>霧灰防風夾克</h3><p class="price">$1,880</p><button class="add-to-cart">加入購物車</button></div>
+            </div>
+
+            <div class="product-card" data-category="bottom">
+                <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600" alt="Chinos">
+                <div class="product-info"><h3>質感卡其長褲</h3><p class="price">$950</p><button class="add-to-cart">加入購物車</button></div>
+            </div>
+            <div class="product-card" data-category="bottom">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="Jeans">
+                <div class="product-info"><h3>深藍丹寧長褲</h3><p class="price">$980</p><button class="add-to-cart">加入購物車</button></div>
+            </div>
+
+            <div class="product-card" data-category="outer">
+                <img src="https://images.unsplash.com/photo-1539533377285-b9dfb0ee4c84?w=600" alt="Wool Coat">
+                <div class="product-info"><h3>經典毛呢大衣</h3><p class="price">$3,500</p><button class="add-to-cart">加入購物車</button></div>
+            </div>
+            <div class="product-card" data-category="outer">
+                <img src="https://images.unsplash.com/photo-1548624149-f9b1859aa7d0?w=600" alt="Cardigan">
+                <div class="product-info"><h3>深棕針織外套</h3><p class="price">$1,450</p><button class="add-to-cart">加入購物車</button></div>
+            </div>
+        </div>
+
+        <h2 class="section-title">隨機穿搭提案</h2>
+        <div class="outfit-generator">
+            <button id="generateOutfitBtn" class="btn">生成今日搭配</button>
+            <div id="randomOutfitDisplay" class="random-outfit-display">
+                <div class="outfit-item"><img id="outfitTop" src="https://placehold.co/400x500/ebeae6/4a3728?text=Top" alt="上裝"><p>上裝</p></div>
+                <div class="outfit-item"><img id="outfitBottom" src="https://placehold.co/400x500/ebeae6/4a3728?text=Bottom" alt="下裝"><p>下裝</p></div>
+                <div class="outfit-item"><img id="outfitOuter" src="https://placehold.co/400x500/ebeae6/4a3728?text=Outer" alt="外套"><p>外套</p></div>
+            </div>
+        </div>
+    </main>
+
+    <footer><p>&copy; 2026 Aura Autumn. All Rights Reserved.</p></footer>
+    <script src="index.js"></script>
+</body>
+</html>
